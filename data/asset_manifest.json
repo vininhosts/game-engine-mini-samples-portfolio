@@ -1,0 +1,42 @@
+{
+  "game": "Circuit Courier",
+  "engine": "Godot 4.x",
+  "target_loop_seconds": 45,
+  "assets": [
+    {
+      "id": "player_ship",
+      "type": "sprite",
+      "path": "res://assets/sprites/player.svg",
+      "scene": "res://scenes/player.tscn",
+      "tags": ["player", "movement"]
+    },
+    {
+      "id": "energy_pickup",
+      "type": "sprite",
+      "path": "res://assets/sprites/pickup.svg",
+      "scene": "res://scenes/pickup.tscn",
+      "tags": ["collectible", "score"]
+    },
+    {
+      "id": "warning_hazard",
+      "type": "sprite",
+      "path": "res://assets/sprites/hazard.svg",
+      "scene": "res://scenes/hazard.tscn",
+      "tags": ["obstacle", "damage"]
+    },
+    {
+      "id": "finish_gate",
+      "type": "sprite",
+      "path": "res://assets/sprites/goal.svg",
+      "scene": "res://scenes/goal.tscn",
+      "tags": ["objective", "win_condition"]
+    }
+  ],
+  "balance": {
+    "player_speed": 260,
+    "pickup_count": 8,
+    "hazard_count": 6,
+    "score_to_win": 8,
+    "hazard_penalty": 1
+  }
+}

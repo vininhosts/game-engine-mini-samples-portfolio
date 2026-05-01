@@ -1,0 +1,62 @@
+{
+  "portfolio": "Circuit Courier Multi-Engine Samples",
+  "samples": [
+    {
+      "engine": "Godot",
+      "language": "GDScript",
+      "entry_file": "project.godot",
+      "project_dir": ".",
+      "core_files": [
+        "scenes/main.tscn",
+        "scripts/game.gd",
+        "scripts/player.gd"
+      ],
+      "concepts": ["scene composition", "signals", "input actions", "asset manifest"]
+    },
+    {
+      "engine": "Defold",
+      "language": "Lua",
+      "entry_file": "engines/defold/circuit_courier_defold/game.project",
+      "project_dir": "engines/defold/circuit_courier_defold",
+      "core_files": [
+        "engines/defold/circuit_courier_defold/main/main.collection",
+        "engines/defold/circuit_courier_defold/main/courier.script"
+      ],
+      "concepts": ["bootstrap collection", "script lifecycle", "keyboard input", "factory spawning plan"]
+    },
+    {
+      "engine": "Solar2D",
+      "language": "Lua",
+      "entry_file": "engines/solar2d/circuit_courier_solar2d/main.lua",
+      "project_dir": "engines/solar2d/circuit_courier_solar2d",
+      "core_files": [
+        "engines/solar2d/circuit_courier_solar2d/config.lua",
+        "engines/solar2d/circuit_courier_solar2d/build.settings"
+      ],
+      "concepts": ["display groups", "runtime loop", "keyboard input", "collision checks"]
+    },
+    {
+      "engine": "Panda3D",
+      "language": "Python",
+      "entry_file": "engines/panda3d/circuit_courier_panda3d/main.py",
+      "project_dir": "engines/panda3d/circuit_courier_panda3d",
+      "core_files": [
+        "engines/panda3d/circuit_courier_panda3d/requirements.txt",
+        "engines/panda3d/circuit_courier_panda3d/config.prc"
+      ],
+      "concepts": ["ShowBase", "task manager", "keyboard events", "2D scene graph"]
+    },
+    {
+      "engine": "Stride",
+      "language": "C#",
+      "entry_file": "engines/stride/circuit_courier_stride/Scripts/CourierController.cs",
+      "project_dir": "engines/stride/circuit_courier_stride",
+      "core_files": [
+        "engines/stride/circuit_courier_stride/Scripts/EnergyPickup.cs",
+        "engines/stride/circuit_courier_stride/Scripts/DeliveryGate.cs",
+        "engines/stride/circuit_courier_stride/README.md"
+      ],
+      "concepts": ["SyncScript", "entity transforms", "keyboard input", "trigger-style proximity logic"]
+    }
+  ]
+}

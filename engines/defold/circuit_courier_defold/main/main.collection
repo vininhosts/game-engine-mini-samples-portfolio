@@ -1,0 +1,10 @@
+name: "main"
+instances {
+  id: "courier"
+  prototype: "/main/courier.go"
+  position {
+    x: 120.0
+    y: 120.0
+    z: 0.0
+  }
+}

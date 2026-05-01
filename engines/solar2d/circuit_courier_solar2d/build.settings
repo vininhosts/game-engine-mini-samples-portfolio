@@ -1,0 +1,12 @@
+settings =
+{
+	orientation =
+	{
+		default = "landscapeRight",
+		supported = { "landscapeRight", "landscapeLeft" }
+	},
+	window =
+	{
+		titleText = "Circuit Courier Solar2D"
+	}
+}

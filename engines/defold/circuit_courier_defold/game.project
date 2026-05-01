@@ -1,0 +1,13 @@
+[project]
+title = Circuit Courier Defold
+version = 0.1.0
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[display]
+width = 960
+height = 540
+
+[input]
+game_binding = /main/input.game_bindingc

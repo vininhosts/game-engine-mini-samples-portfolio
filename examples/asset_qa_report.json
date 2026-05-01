@@ -1,0 +1,73 @@
+{
+  "game": "Circuit Courier",
+  "engine": "Godot 4.x",
+  "asset_count": 4,
+  "asset_tags": {
+    "collectible": 1,
+    "damage": 1,
+    "movement": 1,
+    "objective": 1,
+    "obstacle": 1,
+    "player": 1,
+    "score": 1,
+    "win_condition": 1
+  },
+  "duplicate_asset_ids": [],
+  "missing_required_tags": [],
+  "referenced_resource_count": 13,
+  "balance": {
+    "player_speed": 260,
+    "pickup_count": 8,
+    "hazard_count": 6,
+    "score_to_win": 8,
+    "hazard_penalty": 1
+  },
+  "balance_issues": [],
+  "assets": [
+    {
+      "id": "player_ship",
+      "type": "sprite",
+      "path": "res://assets/sprites/player.svg",
+      "scene": "res://scenes/player.tscn",
+      "tags": [
+        "player",
+        "movement"
+      ],
+      "issues": []
+    },
+    {
+      "id": "energy_pickup",
+      "type": "sprite",
+      "path": "res://assets/sprites/pickup.svg",
+      "scene": "res://scenes/pickup.tscn",
+      "tags": [
+        "collectible",
+        "score"
+      ],
+      "issues": []
+    },
+    {
+      "id": "warning_hazard",
+      "type": "sprite",
+      "path": "res://assets/sprites/hazard.svg",
+      "scene": "res://scenes/hazard.tscn",
+      "tags": [
+        "obstacle",
+        "damage"
+      ],
+      "issues": []
+    },
+    {
+      "id": "finish_gate",
+      "type": "sprite",
+      "path": "res://assets/sprites/goal.svg",
+      "scene": "res://scenes/goal.tscn",
+      "tags": [
+        "objective",
+        "win_condition"
+      ],
+      "issues": []
+    }
+  ],
+  "summary_issues": []
+}

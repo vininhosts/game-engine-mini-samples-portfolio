@@ -1,0 +1,76 @@
+[gd_scene load_steps=8 format=3 uid="uid://circuit_main"]
+
+[ext_resource type="Script" path="res://scripts/game.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/goal.tscn" id="3"]
+
+[sub_resource type="Gradient" id="Gradient_bg"]
+offsets = PackedFloat32Array(0, 1)
+colors = PackedColorArray(0.05, 0.08, 0.12, 1, 0.06, 0.15, 0.17, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_bg"]
+gradient = SubResource("Gradient_bg")
+width = 960
+height = 540
+fill = 1
+fill_from = Vector2(0.5, 0)
+fill_to = Vector2(0.5, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.04, 0.06, 0.08, 0.74)
+border_color = Color(0.34, 0.47, 0.58, 0.65)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 960.0
+offset_bottom = 540.0
+texture = SubResource("GradientTexture2D_bg")
+
+[node name="ArenaFrame" type="ReferenceRect" parent="."]
+position = Vector2(64, 70)
+size = Vector2(832, 392)
+border_color = Color(0.34, 0.79, 0.75, 0.55)
+border_width = 3.0
+
+[node name="Pickups" type="Node2D" parent="."]
+
+[node name="Hazards" type="Node2D" parent="."]
+
+[node name="Goal" parent="." instance=ExtResource("3")]
+position = Vector2(850, 430)
+
+[node name="Player" parent="." instance=ExtResource("2")]
+position = Vector2(112, 118)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="PanelContainer" parent="UI"]
+offset_left = 18.0
+offset_top = 16.0
+offset_right = 380.0
+offset_bottom = 86.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/Panel"]
+theme_override_constants/margin_left = 14
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 14
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Panel/MarginContainer"]
+
+[node name="ScoreLabel" type="Label" parent="UI/Panel/MarginContainer/VBoxContainer"]
+text = "Energy 0/8"
+
+[node name="StatusLabel" type="Label" parent="UI/Panel/MarginContainer/VBoxContainer"]
+text = "Collect all energy, then reach the green gate."

@@ -1,0 +1,89 @@
+{
+  "portfolio": "Circuit Courier Multi-Engine Samples",
+  "sample_count": 5,
+  "engines": [
+    "Godot",
+    "Defold",
+    "Solar2D",
+    "Panda3D",
+    "Stride"
+  ],
+  "samples": [
+    {
+      "engine": "Godot",
+      "language": "GDScript",
+      "entry_file": "project.godot",
+      "file_count": 4,
+      "missing_files": [],
+      "empty_files": [],
+      "concepts": [
+        "scene composition",
+        "signals",
+        "input actions",
+        "asset manifest"
+      ],
+      "issues": []
+    },
+    {
+      "engine": "Defold",
+      "language": "Lua",
+      "entry_file": "engines/defold/circuit_courier_defold/game.project",
+      "file_count": 3,
+      "missing_files": [],
+      "empty_files": [],
+      "concepts": [
+        "bootstrap collection",
+        "script lifecycle",
+        "keyboard input",
+        "factory spawning plan"
+      ],
+      "issues": []
+    },
+    {
+      "engine": "Solar2D",
+      "language": "Lua",
+      "entry_file": "engines/solar2d/circuit_courier_solar2d/main.lua",
+      "file_count": 3,
+      "missing_files": [],
+      "empty_files": [],
+      "concepts": [
+        "display groups",
+        "runtime loop",
+        "keyboard input",
+        "collision checks"
+      ],
+      "issues": []
+    },
+    {
+      "engine": "Panda3D",
+      "language": "Python",
+      "entry_file": "engines/panda3d/circuit_courier_panda3d/main.py",
+      "file_count": 3,
+      "missing_files": [],
+      "empty_files": [],
+      "concepts": [
+        "ShowBase",
+        "task manager",
+        "keyboard events",
+        "2D scene graph"
+      ],
+      "issues": []
+    },
+    {
+      "engine": "Stride",
+      "language": "C#",
+      "entry_file": "engines/stride/circuit_courier_stride/Scripts/CourierController.cs",
+      "file_count": 4,
+      "missing_files": [],
+      "empty_files": [],
+      "concepts": [
+        "SyncScript",
+        "entity transforms",
+        "keyboard input",
+        "trigger-style proximity logic"
+      ],
+      "issues": []
+    }
+  ],
+  "summary_issues": []
+}
